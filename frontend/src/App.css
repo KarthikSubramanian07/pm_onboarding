@@ -131,3 +131,48 @@ body {
   font-size: 0.9rem;
   cursor: pointer;
 }
+
+.add-form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.form-error {
+  width: 100%;
+  font-size: 0.9rem;
+  color: #c62828;
+}
+
+.form-error:empty {
+  display: none;
+}
+
+.loading {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .inventory-table th,
+  .inventory-table td {
+    padding: 12px 8px;
+  }
+
+  .inventory-table th {
+    font-size: 0.75rem;
+    letter-spacing: 0;
+  }
+
+  .inventory-table td {
+    font-size: 0.85rem;
+  }
+
+  /* a very long name scrolls inside the list instead of widening the page */
+  .inventory-container {
+    overflow-x: auto;
+  }
+}

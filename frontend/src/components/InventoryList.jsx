@@ -1,7 +1,8 @@
-function InventoryList({ items }) {
+function InventoryList({ items, loading }) {
   return (
     <div className="inventory-container">
       <h2>Open Project — Inventory</h2>
+      {loading && <p className="loading">Loading inventory…</p>}
       <table className="inventory-table">
         <thead>
           <tr>
