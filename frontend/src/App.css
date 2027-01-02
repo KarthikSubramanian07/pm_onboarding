@@ -151,3 +151,28 @@ body {
   margin-bottom: 1rem;
   color: #444;
 }
+
+@media (max-width: 600px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .inventory-table th,
+  .inventory-table td {
+    padding: 12px 8px;
+  }
+
+  .inventory-table th {
+    font-size: 0.75rem;
+    letter-spacing: 0;
+  }
+
+  .inventory-table td {
+    font-size: 0.85rem;
+  }
+
+  /* a very long name scrolls inside the list instead of widening the page */
+  .inventory-container {
+    overflow-x: auto;
+  }
+}
